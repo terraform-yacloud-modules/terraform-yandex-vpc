@@ -1,3 +1,7 @@
+## v3.21.0 - 2026-12-12
+### Chores
+- c64536e chore(deps): bump nat_instance::terraform-yandex-instance ([#125](https://github.com/terraform-yacloud-modules/terraform-yandex-vpc/pull/125))
+
 ## v3.20.0 - 2026-11-26
 ### Chores
 - 1d70375 chore(deps): bump nat_instance::terraform-yandex-instance
